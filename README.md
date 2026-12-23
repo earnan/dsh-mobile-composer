@@ -1,5 +1,7 @@
 # dsh-mobile-composer
 
+> 状态：索引 ｜ 权威：否 ｜ 更新：2026-10-25
+
 DSH（DeepSeek Harness）移动端 UI 增强插件：让手机通过公网/局域网访问 DSH Web UI 时，获得接近桌面端的完整体验。
 
 纯 Cordis 客户端插件，**不改官方源码**，通过官方槽位（slot）+ 服务面 + DOM 注入实现。
